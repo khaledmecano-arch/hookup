@@ -611,7 +611,6 @@ public void onReadRemoteRssi(BluetoothGatt bluetoothGatt,
             distanceLabel.setText(distanceText());
         }
     });
-}
 
     @SuppressLint("MissingPermission")
     private void writeNextDescriptor(BluetoothGatt bluetoothGatt) {
@@ -943,5 +942,4 @@ protected void onPause() {
         closeGatt();
         super.onDestroy();
     }
-}
 }
