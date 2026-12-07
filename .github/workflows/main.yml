@@ -1,4 +1,4 @@
-name: Build RUNNER PLEVO APK
+name: Build RUNNER_PLEVO APK
 
 on:
   push:
